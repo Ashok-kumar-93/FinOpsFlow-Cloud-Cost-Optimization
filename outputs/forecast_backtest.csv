@@ -1,0 +1,11 @@
+fold,train_end,model,MAE,MAPE_pct,total_error_pct
+1,2026-05-31,FinOpsFlow trend+seasonal,97.194,5.736,0.531
+1,2026-05-31,Naive (last week repeat),133.435,7.779,-1.772
+2,2026-06-30,FinOpsFlow trend+seasonal,89.067,5.195,1.719
+2,2026-06-30,Naive (last week repeat),112.808,6.491,1.471
+3,2026-07-31,FinOpsFlow trend+seasonal,83.892,4.414,0.07
+3,2026-07-31,Naive (last week repeat),125.931,7.13,-2.098
+4,2026-08-31,FinOpsFlow trend+seasonal,84.761,4.471,-0.196
+4,2026-08-31,Naive (last week repeat),127.434,6.596,-2.306
+5,2026-09-30,FinOpsFlow trend+seasonal,108.454,5.78,3.306
+5,2026-09-30,Naive (last week repeat),108.176,5.665,2.657

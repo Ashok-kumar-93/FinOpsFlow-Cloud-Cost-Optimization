@@ -1,0 +1,3 @@
+model,MAE,MAPE_pct,total_error_pct
+FinOpsFlow trend+seasonal,92.67,5.12,1.16
+Naive (last week repeat),121.56,6.73,2.06

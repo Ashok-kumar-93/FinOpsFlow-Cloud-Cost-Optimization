@@ -1,0 +1,11 @@
+Loaded 9,010 billing rows, 365 business rows
+Removed 250 exact duplicate rows
+Standardised mixed date formats; unparseable dates dropped: 0
+Normalised text casing/whitespace (service, environment)
+Fixed 60 negative cost values (sign errors) using absolute value
+Imputed 50 missing costs with service+environment median
+Flagged 1500 rows (17.1%) with missing team tag as 'Untagged'
+Clean dataset: 8,760 rows, total spend $605,193
+Detected 4 cost anomalies (robust z>6); top excess $1,186
+30-day forecast: $61,897 (90% band $55,944-$68,483)
+Identified $104,755 potential savings (17.3% of spend)
